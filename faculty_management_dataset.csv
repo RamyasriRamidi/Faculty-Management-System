@@ -1,0 +1,1001 @@
+Faculty_ID,Name,Department,Experience_Years,Salary,Qualification,Research_Papers_Published,Performance_Rating,Job_Satisfaction
+101,Dr. Faculty1,Psychology,30,52231,PhD,82,4.7,Medium
+102,Dr. Faculty2,Biology,5,82210,PhD,38,3.0,Medium
+103,Dr. Faculty3,Biology,35,138328,Masters,37,4.0,High
+104,Dr. Faculty4,Psychology,1,92782,Masters,24,4.1,Medium
+105,Dr. Faculty5,Philosophy,11,98862,PhD,24,5.0,Medium
+106,Dr. Faculty6,Economics,4,57593,PhD,29,4.0,Very High
+107,Dr. Faculty7,Philosophy,22,103069,Masters,55,4.3,High
+108,Dr. Faculty8,Psychology,22,109191,Masters,76,3.6,Low
+109,Dr. Faculty9,Chemistry,28,110570,Masters,34,3.7,Low
+110,Dr. Faculty10,Physics,17,135737,PhD,36,4.7,Very High
+111,Dr. Faculty11,Chemistry,10,75200,PhD,58,3.0,Low
+112,Dr. Faculty12,Philosophy,18,50346,PhD,68,4.7,Very High
+113,Dr. Faculty13,Biology,32,141814,Masters,94,3.4,High
+114,Dr. Faculty14,Psychology,40,98204,Masters,49,4.1,Low
+115,Dr. Faculty15,English,25,108801,Masters,9,3.3,Medium
+116,Dr. Faculty16,Computer Science,17,127621,Masters,14,3.6,Medium
+117,Dr. Faculty17,History,30,114715,Masters,59,4.2,High
+118,Dr. Faculty18,Economics,16,64599,Masters,23,4.3,Low
+119,Dr. Faculty19,Computer Science,12,87281,PhD,95,3.2,Low
+120,Dr. Faculty20,Psychology,22,122792,PhD,0,4.7,Medium
+121,Dr. Faculty21,Psychology,6,144554,PhD,27,3.5,Low
+122,Dr. Faculty22,Biology,32,144782,PhD,88,4.0,Medium
+123,Dr. Faculty23,Computer Science,6,60310,Masters,26,4.8,Low
+124,Dr. Faculty24,Physics,11,129442,PhD,86,3.1,Medium
+125,Dr. Faculty25,Physics,37,94335,Masters,21,4.4,Low
+126,Dr. Faculty26,English,6,143867,Masters,93,3.2,High
+127,Dr. Faculty27,Chemistry,27,116851,PhD,78,3.6,Very High
+128,Dr. Faculty28,Mathematics,26,72479,Masters,46,3.9,Medium
+129,Dr. Faculty29,Chemistry,18,65788,PhD,52,4.2,Medium
+130,Dr. Faculty30,Computer Science,8,97417,Masters,8,4.0,Medium
+131,Dr. Faculty31,Psychology,38,65518,PhD,61,3.6,Very High
+132,Dr. Faculty32,Physics,19,66635,PhD,87,4.9,High
+133,Dr. Faculty33,Computer Science,31,73956,Masters,56,4.7,Very High
+134,Dr. Faculty34,Biology,26,130149,Masters,78,3.4,Medium
+135,Dr. Faculty35,Mathematics,36,123275,Masters,67,3.4,High
+136,Dr. Faculty36,Physics,26,73837,PhD,5,3.0,Medium
+137,Dr. Faculty37,History,26,99767,Masters,62,4.0,High
+138,Dr. Faculty38,Physics,15,82236,Masters,7,3.9,Very High
+139,Dr. Faculty39,Computer Science,35,85354,Masters,78,3.4,Medium
+140,Dr. Faculty40,Economics,20,118054,PhD,82,3.9,Medium
+141,Dr. Faculty41,Psychology,16,97161,Masters,10,3.6,Very High
+142,Dr. Faculty42,Philosophy,26,130026,Masters,63,4.8,Very High
+143,Dr. Faculty43,Biology,26,84008,Masters,63,4.6,High
+144,Dr. Faculty44,Physics,26,61143,Masters,87,4.8,Medium
+145,Dr. Faculty45,Computer Science,15,75341,Masters,54,3.1,High
+146,Dr. Faculty46,Economics,7,142221,Masters,0,3.6,Very High
+147,Dr. Faculty47,Physics,6,53810,PhD,76,3.9,Very High
+148,Dr. Faculty48,Philosophy,15,75883,PhD,64,3.6,High
+149,Dr. Faculty49,Psychology,27,68071,Masters,80,4.6,Medium
+150,Dr. Faculty50,History,20,82974,PhD,54,3.5,Very High
+151,Dr. Faculty51,Chemistry,8,127176,Masters,27,4.4,Very High
+152,Dr. Faculty52,Psychology,25,96891,Masters,24,3.2,Very High
+153,Dr. Faculty53,Philosophy,23,145369,PhD,54,4.4,Medium
+154,Dr. Faculty54,English,25,69078,PhD,52,4.5,Very High
+155,Dr. Faculty55,History,15,141308,Masters,72,3.7,Low
+156,Dr. Faculty56,Chemistry,8,62565,Masters,62,4.7,Very High
+157,Dr. Faculty57,Physics,13,127383,PhD,97,3.0,High
+158,Dr. Faculty58,Chemistry,8,66639,PhD,64,4.7,Low
+159,Dr. Faculty59,History,25,58339,Masters,63,3.5,High
+160,Dr. Faculty60,History,20,117392,PhD,63,4.3,Very High
+161,Dr. Faculty61,Computer Science,14,105830,Masters,25,4.2,High
+162,Dr. Faculty62,Psychology,34,124886,Masters,71,3.4,Very High
+163,Dr. Faculty63,Economics,5,82570,Masters,24,3.4,Low
+164,Dr. Faculty64,English,37,96132,PhD,24,3.5,High
+165,Dr. Faculty65,Philosophy,39,96340,PhD,95,4.8,Low
+166,Dr. Faculty66,Philosophy,12,76964,Masters,52,4.7,Very High
+167,Dr. Faculty67,Chemistry,24,53718,Masters,72,4.5,High
+168,Dr. Faculty68,History,21,52591,PhD,21,4.3,Low
+169,Dr. Faculty69,English,31,137467,PhD,91,4.3,Low
+170,Dr. Faculty70,English,8,75645,Masters,80,4.0,Low
+171,Dr. Faculty71,Mathematics,5,80459,PhD,29,4.5,Medium
+172,Dr. Faculty72,Chemistry,28,115550,Masters,56,3.1,Low
+173,Dr. Faculty73,Physics,2,123958,Masters,82,4.9,High
+174,Dr. Faculty74,Biology,37,124158,PhD,60,3.5,High
+175,Dr. Faculty75,English,4,126481,Masters,94,4.1,Medium
+176,Dr. Faculty76,Philosophy,40,70078,Masters,35,4.6,High
+177,Dr. Faculty77,English,24,116407,PhD,32,3.3,Medium
+178,Dr. Faculty78,Computer Science,18,112769,Masters,2,3.1,Low
+179,Dr. Faculty79,History,26,144827,Masters,22,3.8,Medium
+180,Dr. Faculty80,English,18,138337,Masters,70,3.1,Very High
+181,Dr. Faculty81,Mathematics,20,109550,PhD,6,4.9,Very High
+182,Dr. Faculty82,Mathematics,8,59573,PhD,34,4.4,Medium
+183,Dr. Faculty83,Mathematics,20,126209,PhD,21,4.7,Very High
+184,Dr. Faculty84,Economics,21,100741,PhD,31,3.1,Very High
+185,Dr. Faculty85,Biology,8,98770,Masters,80,3.2,Very High
+186,Dr. Faculty86,History,19,97094,PhD,69,4.6,High
+187,Dr. Faculty87,Chemistry,31,130598,Masters,96,3.1,Medium
+188,Dr. Faculty88,Physics,37,129522,Masters,20,4.6,High
+189,Dr. Faculty89,Psychology,16,92484,PhD,83,3.5,Very High
+190,Dr. Faculty90,Biology,36,116525,PhD,75,4.0,High
+191,Dr. Faculty91,Physics,28,60684,PhD,84,4.9,Low
+192,Dr. Faculty92,English,10,111367,Masters,22,4.0,Low
+193,Dr. Faculty93,Philosophy,10,79025,Masters,64,3.3,Low
+194,Dr. Faculty94,Biology,14,71071,PhD,40,4.7,Very High
+195,Dr. Faculty95,Computer Science,32,128495,Masters,75,3.6,Medium
+196,Dr. Faculty96,History,40,109758,PhD,65,4.2,Low
+197,Dr. Faculty97,Computer Science,23,127037,PhD,26,3.2,Medium
+198,Dr. Faculty98,History,39,74244,Masters,31,4.8,Medium
+199,Dr. Faculty99,English,20,55357,PhD,65,3.0,Low
+200,Dr. Faculty100,Economics,12,102706,Masters,29,3.5,Medium
+201,Dr. Faculty101,Psychology,12,53748,PhD,37,3.1,Very High
+202,Dr. Faculty102,Economics,28,141850,PhD,30,3.6,Medium
+203,Dr. Faculty103,History,34,127223,Masters,73,4.7,Low
+204,Dr. Faculty104,History,39,104345,PhD,57,3.4,Very High
+205,Dr. Faculty105,English,5,98601,Masters,33,3.8,Low
+206,Dr. Faculty106,Economics,4,51646,PhD,40,4.7,Very High
+207,Dr. Faculty107,Mathematics,20,145390,Masters,82,4.4,Low
+208,Dr. Faculty108,Philosophy,25,86611,Masters,78,3.2,Medium
+209,Dr. Faculty109,Philosophy,11,67207,PhD,29,3.1,Low
+210,Dr. Faculty110,History,31,50941,PhD,55,4.8,Very High
+211,Dr. Faculty111,History,32,111809,Masters,33,3.3,Low
+212,Dr. Faculty112,Philosophy,4,143040,PhD,98,3.1,Medium
+213,Dr. Faculty113,Chemistry,15,86694,PhD,100,4.2,Low
+214,Dr. Faculty114,Physics,36,58695,Masters,80,4.6,High
+215,Dr. Faculty115,Computer Science,7,144826,PhD,94,4.9,High
+216,Dr. Faculty116,Physics,15,143917,Masters,25,3.5,High
+217,Dr. Faculty117,Physics,3,127627,PhD,87,4.1,Very High
+218,Dr. Faculty118,Philosophy,11,85712,PhD,57,4.3,Very High
+219,Dr. Faculty119,Physics,39,105907,PhD,51,3.9,Low
+220,Dr. Faculty120,Chemistry,20,74400,Masters,29,4.2,Low
+221,Dr. Faculty121,Physics,5,142613,Masters,5,3.5,Medium
+222,Dr. Faculty122,Biology,3,144505,Masters,1,3.4,High
+223,Dr. Faculty123,English,24,71950,Masters,62,3.6,Medium
+224,Dr. Faculty124,Chemistry,5,83680,Masters,66,3.5,Medium
+225,Dr. Faculty125,Economics,32,94449,PhD,96,3.2,Very High
+226,Dr. Faculty126,Economics,22,74685,PhD,22,4.6,High
+227,Dr. Faculty127,Biology,21,102417,PhD,92,4.4,Very High
+228,Dr. Faculty128,Chemistry,13,119820,PhD,94,3.3,Low
+229,Dr. Faculty129,English,23,102534,PhD,57,3.9,Medium
+230,Dr. Faculty130,Philosophy,39,73099,PhD,9,4.3,High
+231,Dr. Faculty131,English,27,71338,PhD,67,4.4,Low
+232,Dr. Faculty132,Biology,27,83352,Masters,31,3.2,Very High
+233,Dr. Faculty133,Physics,11,138875,PhD,100,4.4,Medium
+234,Dr. Faculty134,Biology,22,122163,PhD,8,4.6,Low
+235,Dr. Faculty135,History,36,64080,Masters,6,4.0,Very High
+236,Dr. Faculty136,Computer Science,24,79670,PhD,31,3.3,Low
+237,Dr. Faculty137,English,37,124457,Masters,43,3.2,Medium
+238,Dr. Faculty138,Computer Science,35,101037,Masters,29,4.1,Low
+239,Dr. Faculty139,Economics,14,59335,PhD,46,4.5,Very High
+240,Dr. Faculty140,Philosophy,9,132724,PhD,31,4.6,Medium
+241,Dr. Faculty141,Mathematics,12,139457,Masters,74,3.2,Low
+242,Dr. Faculty142,Biology,17,54944,Masters,34,3.1,Low
+243,Dr. Faculty143,Mathematics,35,107665,Masters,29,3.4,Very High
+244,Dr. Faculty144,Physics,3,144665,PhD,17,4.3,Medium
+245,Dr. Faculty145,Mathematics,16,142831,Masters,4,3.1,Medium
+246,Dr. Faculty146,Biology,18,73895,PhD,91,3.7,High
+247,Dr. Faculty147,Computer Science,24,99103,PhD,62,4.0,High
+248,Dr. Faculty148,Philosophy,28,79671,Masters,6,4.9,Very High
+249,Dr. Faculty149,English,40,103250,Masters,15,4.1,Very High
+250,Dr. Faculty150,Chemistry,10,54568,PhD,37,3.4,Medium
+251,Dr. Faculty151,History,39,91088,PhD,81,4.2,High
+252,Dr. Faculty152,Chemistry,14,147249,Masters,85,4.6,Medium
+253,Dr. Faculty153,Mathematics,36,67242,PhD,42,3.2,Very High
+254,Dr. Faculty154,English,39,60321,Masters,8,4.3,Very High
+255,Dr. Faculty155,Economics,15,82496,Masters,23,4.0,Very High
+256,Dr. Faculty156,Psychology,10,141653,PhD,51,3.4,Very High
+257,Dr. Faculty157,Biology,23,72387,Masters,85,3.3,High
+258,Dr. Faculty158,Chemistry,21,94653,Masters,11,3.0,Medium
+259,Dr. Faculty159,Economics,16,113943,Masters,22,5.0,Low
+260,Dr. Faculty160,English,2,122214,Masters,12,3.8,High
+261,Dr. Faculty161,Philosophy,31,83346,Masters,100,3.9,Very High
+262,Dr. Faculty162,Computer Science,7,100844,Masters,74,3.8,Low
+263,Dr. Faculty163,Philosophy,17,82126,PhD,90,4.0,Medium
+264,Dr. Faculty164,Physics,9,57374,PhD,83,4.1,Medium
+265,Dr. Faculty165,Chemistry,13,80191,PhD,47,4.3,Medium
+266,Dr. Faculty166,Computer Science,40,117198,PhD,100,3.8,High
+267,Dr. Faculty167,Physics,29,129794,Masters,8,3.1,Medium
+268,Dr. Faculty168,English,7,69464,Masters,26,3.9,Very High
+269,Dr. Faculty169,Psychology,11,98050,Masters,76,4.4,Very High
+270,Dr. Faculty170,Economics,1,54046,Masters,63,3.8,Very High
+271,Dr. Faculty171,Physics,25,109949,Masters,37,4.6,Medium
+272,Dr. Faculty172,Chemistry,21,149409,PhD,28,3.0,Very High
+273,Dr. Faculty173,English,22,69376,PhD,61,3.5,Medium
+274,Dr. Faculty174,Physics,23,57719,PhD,72,4.3,High
+275,Dr. Faculty175,Physics,13,129760,Masters,30,4.0,Low
+276,Dr. Faculty176,Psychology,40,89857,PhD,82,3.5,High
+277,Dr. Faculty177,Economics,22,128891,PhD,59,3.5,High
+278,Dr. Faculty178,Philosophy,27,90683,PhD,3,3.1,High
+279,Dr. Faculty179,Philosophy,16,127014,PhD,96,3.0,High
+280,Dr. Faculty180,English,16,122242,PhD,22,4.1,Medium
+281,Dr. Faculty181,Psychology,26,121666,PhD,74,3.2,Low
+282,Dr. Faculty182,Psychology,32,75761,PhD,12,3.6,High
+283,Dr. Faculty183,History,3,118226,PhD,41,3.9,Medium
+284,Dr. Faculty184,Computer Science,2,71350,PhD,88,4.0,Medium
+285,Dr. Faculty185,English,30,92514,Masters,43,3.7,Low
+286,Dr. Faculty186,Computer Science,16,67971,PhD,84,3.8,Medium
+287,Dr. Faculty187,Mathematics,1,128152,PhD,6,3.4,Very High
+288,Dr. Faculty188,Physics,10,67844,PhD,10,3.9,Low
+289,Dr. Faculty189,Chemistry,12,124549,Masters,60,4.4,Medium
+290,Dr. Faculty190,Physics,26,61754,Masters,68,4.4,Medium
+291,Dr. Faculty191,Mathematics,6,63107,PhD,29,4.5,High
+292,Dr. Faculty192,Mathematics,40,69965,PhD,52,4.9,Medium
+293,Dr. Faculty193,Chemistry,16,145426,PhD,49,4.6,Medium
+294,Dr. Faculty194,Chemistry,2,105631,PhD,59,4.0,Very High
+295,Dr. Faculty195,Computer Science,26,139065,Masters,12,3.2,Low
+296,Dr. Faculty196,Psychology,37,123124,PhD,22,3.1,High
+297,Dr. Faculty197,Economics,30,73750,Masters,4,4.3,High
+298,Dr. Faculty198,Psychology,6,106196,Masters,52,5.0,Low
+299,Dr. Faculty199,English,22,138035,Masters,45,3.5,High
+300,Dr. Faculty200,Computer Science,17,121893,PhD,10,4.1,High
+301,Dr. Faculty201,Physics,7,90041,PhD,18,4.6,Low
+302,Dr. Faculty202,Chemistry,9,55012,Masters,25,4.4,Medium
+303,Dr. Faculty203,Chemistry,12,131411,PhD,86,4.5,High
+304,Dr. Faculty204,Biology,8,117107,PhD,81,4.9,High
+305,Dr. Faculty205,Economics,2,121044,PhD,70,3.6,Medium
+306,Dr. Faculty206,Mathematics,20,77484,PhD,91,4.7,Very High
+307,Dr. Faculty207,Physics,39,103964,Masters,94,3.7,Very High
+308,Dr. Faculty208,Physics,30,134927,PhD,86,5.0,Medium
+309,Dr. Faculty209,Biology,23,129707,Masters,87,3.2,Very High
+310,Dr. Faculty210,Mathematics,6,96576,Masters,15,3.7,Medium
+311,Dr. Faculty211,Psychology,10,77507,PhD,12,4.7,Medium
+312,Dr. Faculty212,History,36,123894,Masters,25,3.5,Very High
+313,Dr. Faculty213,History,17,94127,PhD,34,3.5,Low
+314,Dr. Faculty214,Computer Science,25,116077,PhD,80,3.1,Very High
+315,Dr. Faculty215,Biology,39,51476,PhD,15,3.5,Medium
+316,Dr. Faculty216,Chemistry,1,85958,PhD,25,4.5,Low
+317,Dr. Faculty217,Computer Science,11,136979,PhD,69,4.0,Low
+318,Dr. Faculty218,Computer Science,3,127883,Masters,4,3.5,Low
+319,Dr. Faculty219,Mathematics,5,109086,Masters,44,4.4,Medium
+320,Dr. Faculty220,Chemistry,7,112484,PhD,25,4.4,Very High
+321,Dr. Faculty221,Philosophy,24,82463,PhD,56,4.3,Low
+322,Dr. Faculty222,English,8,82911,PhD,54,4.1,Low
+323,Dr. Faculty223,Economics,20,104207,PhD,87,3.9,Low
+324,Dr. Faculty224,English,37,125887,PhD,68,4.0,High
+325,Dr. Faculty225,History,27,125053,Masters,59,4.3,Low
+326,Dr. Faculty226,Mathematics,4,110300,Masters,41,3.2,Low
+327,Dr. Faculty227,Mathematics,26,143299,Masters,6,3.2,Very High
+328,Dr. Faculty228,Economics,37,62807,Masters,30,3.1,High
+329,Dr. Faculty229,Economics,24,50905,PhD,35,3.3,High
+330,Dr. Faculty230,Philosophy,14,115895,PhD,58,3.5,High
+331,Dr. Faculty231,Computer Science,18,102604,Masters,17,4.5,High
+332,Dr. Faculty232,Economics,10,69162,PhD,79,4.3,High
+333,Dr. Faculty233,Mathematics,32,53851,Masters,66,4.9,High
+334,Dr. Faculty234,Computer Science,31,89672,Masters,47,3.1,High
+335,Dr. Faculty235,Physics,18,81031,Masters,17,3.5,Low
+336,Dr. Faculty236,Chemistry,40,111510,Masters,30,3.2,Low
+337,Dr. Faculty237,Philosophy,14,149855,Masters,80,4.3,Low
+338,Dr. Faculty238,Mathematics,34,97622,PhD,40,4.6,Medium
+339,Dr. Faculty239,Biology,19,101053,PhD,54,4.9,High
+340,Dr. Faculty240,English,8,97124,PhD,29,3.2,High
+341,Dr. Faculty241,Economics,33,142468,PhD,57,4.9,High
+342,Dr. Faculty242,Mathematics,39,124032,Masters,7,4.7,Very High
+343,Dr. Faculty243,Psychology,37,74016,Masters,100,4.0,Low
+344,Dr. Faculty244,History,13,139335,PhD,59,4.2,Medium
+345,Dr. Faculty245,Economics,9,129474,Masters,65,4.4,Low
+346,Dr. Faculty246,Biology,21,75587,PhD,34,3.4,Low
+347,Dr. Faculty247,Computer Science,35,126187,Masters,5,3.6,High
+348,Dr. Faculty248,Economics,39,122597,PhD,36,5.0,Very High
+349,Dr. Faculty249,Physics,25,114414,Masters,86,5.0,Very High
+350,Dr. Faculty250,Economics,32,55949,PhD,87,3.3,Very High
+351,Dr. Faculty251,History,7,100585,PhD,5,3.3,Medium
+352,Dr. Faculty252,Mathematics,1,58732,Masters,54,3.8,Very High
+353,Dr. Faculty253,Economics,14,141193,Masters,49,4.7,High
+354,Dr. Faculty254,Chemistry,38,100657,PhD,54,3.0,Medium
+355,Dr. Faculty255,English,17,88412,Masters,66,3.5,Low
+356,Dr. Faculty256,English,34,109593,Masters,52,4.8,High
+357,Dr. Faculty257,History,39,143001,Masters,80,4.8,Medium
+358,Dr. Faculty258,Philosophy,25,83479,PhD,16,4.4,Very High
+359,Dr. Faculty259,Philosophy,28,83120,Masters,86,3.7,High
+360,Dr. Faculty260,Psychology,22,142408,PhD,67,4.8,Low
+361,Dr. Faculty261,Psychology,8,83722,Masters,9,4.1,Medium
+362,Dr. Faculty262,Psychology,36,95202,PhD,76,3.5,Low
+363,Dr. Faculty263,Biology,9,100683,Masters,26,3.2,Low
+364,Dr. Faculty264,Computer Science,26,145683,Masters,38,4.7,High
+365,Dr. Faculty265,Mathematics,18,87409,PhD,79,4.9,Very High
+366,Dr. Faculty266,History,12,132229,PhD,2,4.8,Low
+367,Dr. Faculty267,English,26,93901,Masters,52,4.2,Very High
+368,Dr. Faculty268,Physics,23,130033,PhD,28,3.9,Low
+369,Dr. Faculty269,Biology,2,70875,PhD,5,3.5,Low
+370,Dr. Faculty270,Physics,23,140548,Masters,24,3.4,Very High
+371,Dr. Faculty271,History,27,145639,PhD,52,3.6,Low
+372,Dr. Faculty272,History,38,71260,Masters,21,3.1,High
+373,Dr. Faculty273,Philosophy,37,133122,Masters,79,4.7,Low
+374,Dr. Faculty274,Philosophy,22,51116,PhD,4,4.1,High
+375,Dr. Faculty275,English,30,95138,Masters,22,3.2,Very High
+376,Dr. Faculty276,Chemistry,6,90280,PhD,10,4.3,Very High
+377,Dr. Faculty277,English,40,111087,Masters,33,3.3,Medium
+378,Dr. Faculty278,Chemistry,32,117982,Masters,22,4.2,Low
+379,Dr. Faculty279,Physics,38,105230,PhD,52,4.2,High
+380,Dr. Faculty280,History,2,73437,PhD,21,4.6,Very High
+381,Dr. Faculty281,Psychology,29,131584,Masters,61,3.0,High
+382,Dr. Faculty282,Psychology,9,84027,Masters,19,4.3,Medium
+383,Dr. Faculty283,Chemistry,35,95397,Masters,49,4.7,Low
+384,Dr. Faculty284,Computer Science,35,114379,Masters,48,3.9,High
+385,Dr. Faculty285,Economics,1,96807,Masters,80,4.0,High
+386,Dr. Faculty286,Chemistry,27,52569,PhD,88,4.1,Low
+387,Dr. Faculty287,Economics,18,108952,PhD,76,3.6,Very High
+388,Dr. Faculty288,Economics,5,136894,PhD,59,3.6,Low
+389,Dr. Faculty289,Computer Science,36,136579,Masters,39,4.0,Low
+390,Dr. Faculty290,Psychology,18,73962,Masters,48,3.0,High
+391,Dr. Faculty291,Computer Science,15,80695,Masters,84,3.6,Low
+392,Dr. Faculty292,Psychology,17,135203,Masters,89,4.5,Very High
+393,Dr. Faculty293,Economics,29,123155,Masters,96,3.1,High
+394,Dr. Faculty294,Biology,30,119315,Masters,29,4.5,Low
+395,Dr. Faculty295,Biology,30,138502,PhD,61,4.0,High
+396,Dr. Faculty296,Computer Science,28,131875,PhD,6,4.0,Very High
+397,Dr. Faculty297,Physics,7,84500,PhD,91,4.8,Low
+398,Dr. Faculty298,Economics,14,98625,PhD,17,4.8,Medium
+399,Dr. Faculty299,Psychology,27,100719,PhD,26,3.4,Medium
+400,Dr. Faculty300,Philosophy,7,89637,PhD,68,4.6,Medium
+401,Dr. Faculty301,Biology,28,136068,PhD,3,3.9,Medium
+402,Dr. Faculty302,Computer Science,2,112000,Masters,75,3.8,Medium
+403,Dr. Faculty303,Biology,15,70266,Masters,80,4.3,High
+404,Dr. Faculty304,Physics,32,136393,Masters,37,4.3,Low
+405,Dr. Faculty305,Biology,7,70236,Masters,46,4.0,High
+406,Dr. Faculty306,Philosophy,25,63545,PhD,71,3.9,High
+407,Dr. Faculty307,History,36,143233,PhD,60,3.9,Very High
+408,Dr. Faculty308,Computer Science,25,128520,PhD,61,4.7,Very High
+409,Dr. Faculty309,History,36,52099,PhD,3,3.8,Low
+410,Dr. Faculty310,Chemistry,33,74567,PhD,9,4.9,Medium
+411,Dr. Faculty311,Economics,13,114807,PhD,27,4.1,Very High
+412,Dr. Faculty312,Mathematics,23,83372,PhD,54,4.0,Low
+413,Dr. Faculty313,Philosophy,21,149504,Masters,34,3.9,High
+414,Dr. Faculty314,Psychology,35,90504,Masters,67,4.1,Very High
+415,Dr. Faculty315,Biology,15,108576,Masters,19,3.1,Low
+416,Dr. Faculty316,Philosophy,2,110730,PhD,5,3.2,High
+417,Dr. Faculty317,Computer Science,19,107237,PhD,65,4.8,Low
+418,Dr. Faculty318,Psychology,4,106755,PhD,70,3.3,Very High
+419,Dr. Faculty319,Chemistry,11,50921,Masters,51,4.3,Medium
+420,Dr. Faculty320,Physics,27,51277,Masters,63,4.4,Medium
+421,Dr. Faculty321,Chemistry,10,132915,Masters,64,3.7,Medium
+422,Dr. Faculty322,Mathematics,10,91981,Masters,64,4.2,Low
+423,Dr. Faculty323,Biology,10,94753,Masters,88,4.8,Medium
+424,Dr. Faculty324,Mathematics,18,95462,PhD,79,3.4,Very High
+425,Dr. Faculty325,Biology,31,86980,Masters,16,3.5,Low
+426,Dr. Faculty326,Economics,36,86040,Masters,7,3.2,High
+427,Dr. Faculty327,Physics,17,93488,Masters,47,4.9,High
+428,Dr. Faculty328,Philosophy,38,79252,Masters,27,4.3,Low
+429,Dr. Faculty329,Physics,25,90607,Masters,18,4.5,Very High
+430,Dr. Faculty330,Chemistry,6,149286,Masters,63,4.3,High
+431,Dr. Faculty331,Computer Science,29,126408,Masters,78,4.9,Very High
+432,Dr. Faculty332,English,26,116659,Masters,99,3.5,Low
+433,Dr. Faculty333,History,8,146408,PhD,46,3.2,Very High
+434,Dr. Faculty334,Economics,12,101145,PhD,60,3.3,High
+435,Dr. Faculty335,History,4,103668,PhD,100,3.2,High
+436,Dr. Faculty336,History,4,74268,PhD,59,3.6,Medium
+437,Dr. Faculty337,Philosophy,7,130258,Masters,90,3.7,High
+438,Dr. Faculty338,Economics,12,142095,PhD,63,3.6,High
+439,Dr. Faculty339,Philosophy,33,54965,PhD,14,4.0,Very High
+440,Dr. Faculty340,Philosophy,21,90674,PhD,63,4.8,High
+441,Dr. Faculty341,Psychology,37,104330,Masters,13,3.6,Very High
+442,Dr. Faculty342,Computer Science,15,65346,PhD,83,3.6,Very High
+443,Dr. Faculty343,Physics,37,99692,PhD,81,4.0,High
+444,Dr. Faculty344,History,14,65316,PhD,93,4.2,Very High
+445,Dr. Faculty345,History,4,82698,PhD,20,4.3,High
+446,Dr. Faculty346,Biology,6,124556,Masters,58,3.1,Medium
+447,Dr. Faculty347,Physics,29,90518,Masters,87,4.6,Low
+448,Dr. Faculty348,Chemistry,22,87916,Masters,12,4.1,Low
+449,Dr. Faculty349,Mathematics,15,99886,PhD,22,4.1,High
+450,Dr. Faculty350,Chemistry,22,61032,PhD,33,4.6,Low
+451,Dr. Faculty351,Chemistry,4,144513,Masters,24,3.4,Very High
+452,Dr. Faculty352,Mathematics,27,141126,Masters,27,4.3,Very High
+453,Dr. Faculty353,English,17,138302,PhD,80,3.1,Low
+454,Dr. Faculty354,Physics,9,66276,Masters,12,4.5,Medium
+455,Dr. Faculty355,Chemistry,23,130826,Masters,24,3.6,High
+456,Dr. Faculty356,Computer Science,12,90661,Masters,59,3.5,High
+457,Dr. Faculty357,Mathematics,36,65478,Masters,34,4.6,High
+458,Dr. Faculty358,Computer Science,14,53099,Masters,50,4.9,Low
+459,Dr. Faculty359,Chemistry,6,143449,Masters,7,4.6,Very High
+460,Dr. Faculty360,Physics,9,135960,Masters,90,3.6,Very High
+461,Dr. Faculty361,Philosophy,27,112562,Masters,64,3.4,Low
+462,Dr. Faculty362,Computer Science,23,105539,Masters,65,3.5,Medium
+463,Dr. Faculty363,Computer Science,13,78853,PhD,26,3.1,Very High
+464,Dr. Faculty364,Psychology,32,119048,Masters,61,3.5,High
+465,Dr. Faculty365,Chemistry,14,51586,Masters,64,3.6,Low
+466,Dr. Faculty366,Physics,14,107121,Masters,17,4.3,Low
+467,Dr. Faculty367,Mathematics,26,107944,PhD,86,4.7,Medium
+468,Dr. Faculty368,Philosophy,14,149549,PhD,23,4.0,High
+469,Dr. Faculty369,Economics,4,68897,PhD,55,4.6,Medium
+470,Dr. Faculty370,History,25,125252,Masters,30,3.4,High
+471,Dr. Faculty371,Biology,19,144983,Masters,76,3.7,High
+472,Dr. Faculty372,Economics,6,132155,PhD,33,3.3,Low
+473,Dr. Faculty373,Mathematics,15,117647,Masters,10,3.3,Very High
+474,Dr. Faculty374,Mathematics,27,109587,Masters,46,3.7,Low
+475,Dr. Faculty375,Economics,18,66165,PhD,93,4.7,Very High
+476,Dr. Faculty376,Economics,20,99126,PhD,86,4.8,Medium
+477,Dr. Faculty377,English,36,83857,Masters,40,4.6,High
+478,Dr. Faculty378,Biology,7,70687,PhD,50,3.6,High
+479,Dr. Faculty379,Chemistry,2,89014,PhD,94,3.3,Very High
+480,Dr. Faculty380,Psychology,4,126029,PhD,89,4.0,Very High
+481,Dr. Faculty381,Mathematics,40,65406,Masters,44,4.2,Low
+482,Dr. Faculty382,Mathematics,23,58212,PhD,49,3.5,Very High
+483,Dr. Faculty383,Psychology,30,89564,Masters,15,4.1,Low
+484,Dr. Faculty384,English,29,121487,PhD,82,3.2,Very High
+485,Dr. Faculty385,Physics,34,85429,Masters,1,3.9,Medium
+486,Dr. Faculty386,English,20,71314,Masters,6,3.8,Low
+487,Dr. Faculty387,Physics,14,60212,Masters,68,4.3,High
+488,Dr. Faculty388,History,18,117637,Masters,65,4.9,High
+489,Dr. Faculty389,Physics,1,122412,PhD,38,3.5,Very High
+490,Dr. Faculty390,Psychology,4,79848,PhD,99,3.6,Medium
+491,Dr. Faculty391,Chemistry,36,139783,PhD,32,4.7,High
+492,Dr. Faculty392,Philosophy,17,86164,PhD,76,3.3,Very High
+493,Dr. Faculty393,Mathematics,35,144060,Masters,48,3.5,High
+494,Dr. Faculty394,Biology,10,91003,PhD,53,4.5,Low
+495,Dr. Faculty395,History,27,74513,PhD,71,4.3,Very High
+496,Dr. Faculty396,Physics,23,131426,PhD,60,4.4,High
+497,Dr. Faculty397,Economics,8,83382,PhD,50,3.8,Low
+498,Dr. Faculty398,Physics,36,114396,PhD,18,4.7,High
+499,Dr. Faculty399,Psychology,16,65243,PhD,11,4.5,Medium
+500,Dr. Faculty400,Economics,30,134037,PhD,25,4.8,Low
+501,Dr. Faculty401,Biology,24,86955,PhD,70,3.6,High
+502,Dr. Faculty402,English,16,141691,Masters,19,4.7,Medium
+503,Dr. Faculty403,Mathematics,3,124895,Masters,57,3.4,Low
+504,Dr. Faculty404,Biology,17,84922,Masters,23,4.3,High
+505,Dr. Faculty405,History,21,105189,PhD,53,4.8,Medium
+506,Dr. Faculty406,Mathematics,19,99907,PhD,33,4.3,Low
+507,Dr. Faculty407,Physics,16,92592,PhD,53,3.7,Low
+508,Dr. Faculty408,History,5,78913,PhD,10,3.5,High
+509,Dr. Faculty409,Psychology,28,86070,Masters,47,3.6,Very High
+510,Dr. Faculty410,Chemistry,9,107729,PhD,44,4.2,Medium
+511,Dr. Faculty411,Philosophy,27,103918,Masters,39,3.9,Medium
+512,Dr. Faculty412,Computer Science,3,149764,Masters,13,4.1,Low
+513,Dr. Faculty413,Chemistry,1,116115,PhD,67,4.0,Low
+514,Dr. Faculty414,History,14,127391,Masters,76,4.4,Very High
+515,Dr. Faculty415,Physics,21,79026,PhD,25,3.4,Medium
+516,Dr. Faculty416,Psychology,7,98125,Masters,64,4.3,Very High
+517,Dr. Faculty417,Philosophy,1,82310,PhD,19,4.8,Medium
+518,Dr. Faculty418,Economics,2,99984,PhD,12,3.7,High
+519,Dr. Faculty419,Chemistry,21,51092,PhD,56,4.6,Medium
+520,Dr. Faculty420,Biology,30,123919,PhD,69,3.8,High
+521,Dr. Faculty421,Physics,40,64706,PhD,32,4.4,Medium
+522,Dr. Faculty422,English,39,144349,PhD,50,4.7,High
+523,Dr. Faculty423,Mathematics,16,93980,PhD,81,3.6,Low
+524,Dr. Faculty424,Philosophy,4,91770,PhD,76,4.1,Low
+525,Dr. Faculty425,Philosophy,5,67105,PhD,71,3.8,Low
+526,Dr. Faculty426,Mathematics,22,92768,Masters,65,5.0,Low
+527,Dr. Faculty427,Philosophy,26,102431,Masters,94,3.7,Low
+528,Dr. Faculty428,English,28,107567,PhD,86,3.9,High
+529,Dr. Faculty429,Economics,3,81921,PhD,35,4.2,Very High
+530,Dr. Faculty430,Philosophy,33,85282,Masters,22,4.8,Medium
+531,Dr. Faculty431,English,23,103887,Masters,7,3.8,Low
+532,Dr. Faculty432,History,40,79364,PhD,92,4.8,Medium
+533,Dr. Faculty433,Philosophy,30,79386,Masters,72,3.5,High
+534,Dr. Faculty434,Philosophy,6,118784,Masters,13,3.9,High
+535,Dr. Faculty435,Philosophy,8,94799,Masters,36,4.7,High
+536,Dr. Faculty436,English,32,54573,PhD,36,4.0,Medium
+537,Dr. Faculty437,Physics,15,51814,PhD,64,3.5,Medium
+538,Dr. Faculty438,Psychology,13,59966,Masters,97,3.6,Low
+539,Dr. Faculty439,English,27,51949,PhD,40,4.3,Medium
+540,Dr. Faculty440,History,18,118212,PhD,84,3.7,High
+541,Dr. Faculty441,English,27,57576,Masters,60,3.1,Very High
+542,Dr. Faculty442,English,11,79013,Masters,76,3.3,Medium
+543,Dr. Faculty443,History,17,83510,Masters,95,3.7,Low
+544,Dr. Faculty444,Chemistry,15,74489,PhD,45,3.5,Medium
+545,Dr. Faculty445,Chemistry,5,81484,Masters,91,3.5,High
+546,Dr. Faculty446,Mathematics,23,78094,Masters,100,3.6,Very High
+547,Dr. Faculty447,Mathematics,10,57078,Masters,76,3.6,High
+548,Dr. Faculty448,Psychology,22,103804,PhD,37,5.0,Very High
+549,Dr. Faculty449,Philosophy,13,114591,Masters,77,3.9,High
+550,Dr. Faculty450,Psychology,18,92925,PhD,76,4.0,Medium
+551,Dr. Faculty451,Mathematics,34,52364,PhD,61,4.3,Low
+552,Dr. Faculty452,Physics,5,83045,PhD,59,3.4,Medium
+553,Dr. Faculty453,Psychology,1,70678,PhD,11,3.2,High
+554,Dr. Faculty454,Psychology,8,83532,PhD,40,4.3,High
+555,Dr. Faculty455,Computer Science,37,106106,PhD,75,4.9,Medium
+556,Dr. Faculty456,Physics,39,134878,Masters,49,3.3,Very High
+557,Dr. Faculty457,Chemistry,31,117203,Masters,9,3.7,Low
+558,Dr. Faculty458,Philosophy,15,81772,Masters,98,3.2,High
+559,Dr. Faculty459,Physics,39,140199,PhD,23,3.1,High
+560,Dr. Faculty460,Chemistry,26,109118,Masters,47,3.9,Medium
+561,Dr. Faculty461,Mathematics,37,147588,Masters,2,3.4,High
+562,Dr. Faculty462,Physics,6,79646,PhD,46,3.3,High
+563,Dr. Faculty463,Chemistry,24,63267,Masters,93,4.1,High
+564,Dr. Faculty464,Philosophy,16,98259,PhD,33,4.2,Low
+565,Dr. Faculty465,Philosophy,26,132731,PhD,93,3.6,Medium
+566,Dr. Faculty466,Biology,30,122956,PhD,9,3.4,High
+567,Dr. Faculty467,Philosophy,20,78480,PhD,55,4.2,Very High
+568,Dr. Faculty468,English,14,82382,PhD,85,3.4,Very High
+569,Dr. Faculty469,Psychology,21,122144,PhD,92,4.3,Very High
+570,Dr. Faculty470,English,4,59215,Masters,8,3.6,Very High
+571,Dr. Faculty471,History,20,59784,Masters,34,3.5,Medium
+572,Dr. Faculty472,Psychology,24,83447,PhD,90,4.5,High
+573,Dr. Faculty473,Philosophy,8,141235,PhD,86,3.3,Medium
+574,Dr. Faculty474,Economics,20,113072,Masters,21,4.5,Medium
+575,Dr. Faculty475,English,13,146000,Masters,54,3.9,Very High
+576,Dr. Faculty476,Mathematics,16,130110,PhD,69,4.2,High
+577,Dr. Faculty477,Computer Science,33,146940,Masters,44,4.5,Low
+578,Dr. Faculty478,History,27,124686,PhD,3,3.2,High
+579,Dr. Faculty479,Chemistry,17,93482,Masters,70,4.3,Medium
+580,Dr. Faculty480,English,12,51587,PhD,34,4.9,Medium
+581,Dr. Faculty481,Computer Science,2,59011,PhD,26,4.7,Medium
+582,Dr. Faculty482,Chemistry,13,50542,PhD,29,4.3,Medium
+583,Dr. Faculty483,Economics,5,64939,Masters,1,4.4,Medium
+584,Dr. Faculty484,Biology,30,51899,PhD,86,4.2,High
+585,Dr. Faculty485,English,34,113744,Masters,57,3.3,Low
+586,Dr. Faculty486,Psychology,2,69571,PhD,28,4.1,High
+587,Dr. Faculty487,Computer Science,22,57238,PhD,86,4.0,Low
+588,Dr. Faculty488,History,22,88325,PhD,59,4.7,Medium
+589,Dr. Faculty489,Philosophy,16,91672,Masters,55,3.2,Medium
+590,Dr. Faculty490,Economics,39,126874,PhD,60,3.9,Low
+591,Dr. Faculty491,Philosophy,13,129474,PhD,44,4.7,Medium
+592,Dr. Faculty492,Economics,29,83188,PhD,5,4.7,Very High
+593,Dr. Faculty493,Philosophy,10,133370,Masters,58,3.1,Medium
+594,Dr. Faculty494,Mathematics,30,125477,Masters,4,4.6,Medium
+595,Dr. Faculty495,Computer Science,33,90288,PhD,15,4.9,Very High
+596,Dr. Faculty496,Mathematics,19,108252,Masters,7,5.0,Very High
+597,Dr. Faculty497,Philosophy,23,149234,PhD,5,4.1,Low
+598,Dr. Faculty498,Biology,12,96566,Masters,5,4.7,Medium
+599,Dr. Faculty499,Physics,14,69177,Masters,73,3.6,Medium
+600,Dr. Faculty500,English,30,89768,Masters,33,4.0,Medium
+601,Dr. Faculty501,English,22,74498,Masters,69,3.3,High
+602,Dr. Faculty502,English,1,141318,Masters,69,4.7,Medium
+603,Dr. Faculty503,Chemistry,22,131928,Masters,14,4.3,Medium
+604,Dr. Faculty504,History,31,133368,Masters,38,3.9,Low
+605,Dr. Faculty505,Computer Science,32,62922,PhD,14,3.4,High
+606,Dr. Faculty506,Computer Science,40,99600,PhD,29,4.1,Very High
+607,Dr. Faculty507,Psychology,9,101885,Masters,75,3.5,Medium
+608,Dr. Faculty508,Physics,18,98263,PhD,42,4.3,Medium
+609,Dr. Faculty509,English,34,84049,Masters,74,3.6,Medium
+610,Dr. Faculty510,Mathematics,40,54087,Masters,14,4.1,Very High
+611,Dr. Faculty511,Chemistry,9,105499,Masters,42,3.3,Medium
+612,Dr. Faculty512,English,23,125996,Masters,9,4.4,High
+613,Dr. Faculty513,Economics,33,58633,Masters,99,4.2,High
+614,Dr. Faculty514,English,27,92475,PhD,9,3.2,Very High
+615,Dr. Faculty515,Physics,5,111728,PhD,9,5.0,Medium
+616,Dr. Faculty516,Psychology,8,145292,Masters,66,4.6,Low
+617,Dr. Faculty517,Computer Science,24,54381,PhD,32,3.3,Low
+618,Dr. Faculty518,Psychology,33,149280,PhD,43,3.5,High
+619,Dr. Faculty519,History,18,86383,PhD,33,3.1,Low
+620,Dr. Faculty520,English,24,125710,PhD,18,3.5,High
+621,Dr. Faculty521,Mathematics,2,107264,PhD,77,4.5,Low
+622,Dr. Faculty522,Physics,20,59011,Masters,97,3.2,High
+623,Dr. Faculty523,Mathematics,25,147052,Masters,1,3.6,High
+624,Dr. Faculty524,Psychology,4,111236,PhD,99,4.8,Low
+625,Dr. Faculty525,English,7,85566,PhD,95,3.8,Very High
+626,Dr. Faculty526,Psychology,30,69218,PhD,62,4.5,Low
+627,Dr. Faculty527,English,27,122906,Masters,12,4.1,High
+628,Dr. Faculty528,Computer Science,20,73679,Masters,74,3.9,Low
+629,Dr. Faculty529,Biology,17,57263,PhD,22,3.0,High
+630,Dr. Faculty530,Psychology,20,97138,PhD,30,3.9,Very High
+631,Dr. Faculty531,Psychology,27,135027,PhD,75,3.1,High
+632,Dr. Faculty532,Philosophy,7,137934,PhD,84,3.7,High
+633,Dr. Faculty533,Computer Science,6,102011,PhD,90,4.2,High
+634,Dr. Faculty534,Biology,36,70495,PhD,87,3.6,Very High
+635,Dr. Faculty535,Biology,9,90083,Masters,13,3.7,High
+636,Dr. Faculty536,Economics,28,125863,Masters,77,3.4,Low
+637,Dr. Faculty537,Philosophy,27,102271,PhD,20,3.9,Very High
+638,Dr. Faculty538,Psychology,39,89005,PhD,24,4.7,Very High
+639,Dr. Faculty539,Philosophy,5,120065,PhD,42,4.1,High
+640,Dr. Faculty540,English,15,146790,Masters,45,3.4,High
+641,Dr. Faculty541,Economics,22,115705,PhD,49,4.1,Low
+642,Dr. Faculty542,Biology,31,54066,Masters,37,4.2,Medium
+643,Dr. Faculty543,History,28,108686,Masters,76,3.8,Very High
+644,Dr. Faculty544,Psychology,9,133537,PhD,35,4.7,Medium
+645,Dr. Faculty545,English,13,126794,PhD,88,5.0,Low
+646,Dr. Faculty546,Psychology,10,85104,Masters,88,4.3,Very High
+647,Dr. Faculty547,Biology,2,94608,Masters,82,4.5,High
+648,Dr. Faculty548,Mathematics,6,76757,PhD,53,3.2,Very High
+649,Dr. Faculty549,Psychology,16,142155,PhD,10,4.3,Medium
+650,Dr. Faculty550,Economics,30,121853,Masters,100,4.2,Low
+651,Dr. Faculty551,Biology,22,60640,PhD,23,3.5,High
+652,Dr. Faculty552,History,22,100884,Masters,22,4.1,Medium
+653,Dr. Faculty553,Computer Science,37,144763,Masters,53,3.4,High
+654,Dr. Faculty554,English,28,95139,Masters,37,4.1,Medium
+655,Dr. Faculty555,English,6,142675,PhD,4,3.9,Low
+656,Dr. Faculty556,Economics,40,132372,PhD,24,3.7,Low
+657,Dr. Faculty557,Biology,29,81611,PhD,73,3.9,Medium
+658,Dr. Faculty558,Psychology,33,93551,PhD,78,3.1,Low
+659,Dr. Faculty559,Physics,27,139638,Masters,43,4.9,Medium
+660,Dr. Faculty560,English,23,87344,Masters,87,4.5,Medium
+661,Dr. Faculty561,Philosophy,25,126752,Masters,76,3.6,High
+662,Dr. Faculty562,Biology,11,138039,Masters,64,3.6,High
+663,Dr. Faculty563,Psychology,40,109484,Masters,23,5.0,Medium
+664,Dr. Faculty564,Mathematics,13,91728,Masters,93,4.3,High
+665,Dr. Faculty565,Economics,28,63608,Masters,97,4.8,Low
+666,Dr. Faculty566,Biology,25,109548,Masters,24,4.2,High
+667,Dr. Faculty567,Computer Science,22,139721,Masters,25,3.4,Low
+668,Dr. Faculty568,Psychology,40,144610,Masters,9,3.2,Medium
+669,Dr. Faculty569,Mathematics,20,148189,Masters,44,3.2,Medium
+670,Dr. Faculty570,Computer Science,20,82513,PhD,63,4.1,High
+671,Dr. Faculty571,Chemistry,30,92940,PhD,92,3.9,Medium
+672,Dr. Faculty572,Psychology,27,103605,PhD,21,3.9,Low
+673,Dr. Faculty573,Physics,21,74317,Masters,89,3.3,High
+674,Dr. Faculty574,Philosophy,15,87366,Masters,68,4.4,Very High
+675,Dr. Faculty575,Physics,23,128381,Masters,84,3.1,Low
+676,Dr. Faculty576,Computer Science,12,55407,PhD,86,3.3,Low
+677,Dr. Faculty577,Philosophy,21,134213,PhD,37,3.3,Low
+678,Dr. Faculty578,Mathematics,18,125055,Masters,30,4.7,High
+679,Dr. Faculty579,Physics,7,71084,PhD,14,4.1,Low
+680,Dr. Faculty580,History,39,56524,Masters,40,3.5,Very High
+681,Dr. Faculty581,Physics,27,102127,PhD,42,3.4,Very High
+682,Dr. Faculty582,Psychology,18,77813,Masters,7,3.7,Very High
+683,Dr. Faculty583,Chemistry,19,149190,Masters,5,3.3,High
+684,Dr. Faculty584,Psychology,37,149380,Masters,85,3.8,Very High
+685,Dr. Faculty585,Biology,26,113638,PhD,0,4.8,Very High
+686,Dr. Faculty586,Mathematics,28,109405,PhD,0,3.5,Very High
+687,Dr. Faculty587,History,14,60497,Masters,39,4.8,Very High
+688,Dr. Faculty588,Economics,29,65877,Masters,66,3.9,Very High
+689,Dr. Faculty589,Computer Science,13,121076,PhD,84,3.1,Very High
+690,Dr. Faculty590,Physics,30,143193,PhD,59,5.0,High
+691,Dr. Faculty591,Computer Science,3,149731,PhD,85,4.7,Low
+692,Dr. Faculty592,Mathematics,3,83475,PhD,63,3.5,Medium
+693,Dr. Faculty593,History,34,124296,Masters,88,3.2,High
+694,Dr. Faculty594,Psychology,4,83930,Masters,80,3.2,Low
+695,Dr. Faculty595,Chemistry,21,147450,Masters,37,3.9,Very High
+696,Dr. Faculty596,Psychology,6,141235,PhD,11,3.8,Low
+697,Dr. Faculty597,Economics,31,146291,Masters,26,3.7,Medium
+698,Dr. Faculty598,Psychology,37,70015,Masters,7,4.1,Very High
+699,Dr. Faculty599,Psychology,14,72970,Masters,44,4.8,Very High
+700,Dr. Faculty600,Biology,27,126272,PhD,7,3.9,Medium
+701,Dr. Faculty601,Economics,22,148315,PhD,39,4.8,Medium
+702,Dr. Faculty602,Biology,17,102670,Masters,9,4.8,High
+703,Dr. Faculty603,History,1,84756,PhD,43,4.5,Low
+704,Dr. Faculty604,Chemistry,21,71424,PhD,69,3.5,High
+705,Dr. Faculty605,Psychology,34,50355,Masters,72,4.5,Low
+706,Dr. Faculty606,Chemistry,13,57884,Masters,22,3.2,Very High
+707,Dr. Faculty607,Philosophy,7,90472,PhD,84,5.0,Very High
+708,Dr. Faculty608,Psychology,25,107414,PhD,64,3.1,High
+709,Dr. Faculty609,Biology,40,148752,Masters,28,4.1,Very High
+710,Dr. Faculty610,Physics,16,52753,Masters,43,3.3,Medium
+711,Dr. Faculty611,Physics,20,118411,Masters,54,5.0,Low
+712,Dr. Faculty612,Philosophy,38,89886,PhD,53,3.5,High
+713,Dr. Faculty613,Physics,20,55725,PhD,40,3.5,Medium
+714,Dr. Faculty614,History,39,119931,PhD,48,4.3,High
+715,Dr. Faculty615,Computer Science,16,139495,PhD,65,3.4,High
+716,Dr. Faculty616,Computer Science,33,87458,PhD,75,4.5,Medium
+717,Dr. Faculty617,Psychology,40,68145,Masters,54,4.4,Low
+718,Dr. Faculty618,Psychology,22,68772,PhD,15,3.3,Very High
+719,Dr. Faculty619,Mathematics,20,80974,Masters,96,4.4,Low
+720,Dr. Faculty620,History,17,87164,Masters,7,4.0,Low
+721,Dr. Faculty621,Physics,31,100112,Masters,32,3.5,Low
+722,Dr. Faculty622,Philosophy,23,83986,PhD,11,3.5,Very High
+723,Dr. Faculty623,History,31,142259,PhD,53,4.4,Medium
+724,Dr. Faculty624,Mathematics,1,104097,PhD,57,4.7,Medium
+725,Dr. Faculty625,Mathematics,34,75832,Masters,62,4.3,Low
+726,Dr. Faculty626,Chemistry,27,127660,PhD,83,4.5,High
+727,Dr. Faculty627,Computer Science,31,53626,Masters,44,4.7,Medium
+728,Dr. Faculty628,Physics,5,129192,PhD,9,4.2,High
+729,Dr. Faculty629,Psychology,36,71747,Masters,61,3.7,Low
+730,Dr. Faculty630,Mathematics,8,93313,Masters,47,3.3,Low
+731,Dr. Faculty631,Biology,36,107463,PhD,66,3.1,Medium
+732,Dr. Faculty632,Psychology,4,127907,PhD,99,4.0,Low
+733,Dr. Faculty633,Physics,8,117371,PhD,40,3.8,High
+734,Dr. Faculty634,Economics,7,82947,PhD,62,3.9,Medium
+735,Dr. Faculty635,Mathematics,37,109383,Masters,19,3.4,Low
+736,Dr. Faculty636,Economics,30,124239,PhD,22,4.3,Very High
+737,Dr. Faculty637,Psychology,12,95564,Masters,36,4.8,High
+738,Dr. Faculty638,Computer Science,2,108439,PhD,7,4.9,Medium
+739,Dr. Faculty639,Biology,38,58863,PhD,12,4.1,Very High
+740,Dr. Faculty640,Mathematics,29,88158,PhD,32,3.3,Low
+741,Dr. Faculty641,Computer Science,38,110493,PhD,96,4.6,Very High
+742,Dr. Faculty642,Mathematics,17,70655,Masters,8,4.5,High
+743,Dr. Faculty643,English,33,144930,PhD,32,3.4,High
+744,Dr. Faculty644,Mathematics,3,92795,Masters,5,4.5,Medium
+745,Dr. Faculty645,Chemistry,25,51137,PhD,52,3.2,Medium
+746,Dr. Faculty646,Mathematics,7,81593,Masters,12,4.6,Medium
+747,Dr. Faculty647,History,18,52971,PhD,44,3.7,Medium
+748,Dr. Faculty648,Chemistry,23,82999,Masters,36,4.7,Low
+749,Dr. Faculty649,Psychology,8,140255,Masters,35,3.0,Low
+750,Dr. Faculty650,Physics,20,68247,Masters,16,3.0,High
+751,Dr. Faculty651,Philosophy,8,79569,PhD,98,4.1,Low
+752,Dr. Faculty652,Chemistry,17,51311,PhD,6,3.3,Medium
+753,Dr. Faculty653,Philosophy,9,111405,Masters,32,3.5,Medium
+754,Dr. Faculty654,Computer Science,16,148361,Masters,12,3.9,High
+755,Dr. Faculty655,English,1,80771,Masters,69,3.5,Low
+756,Dr. Faculty656,Economics,13,146887,PhD,54,4.2,Medium
+757,Dr. Faculty657,Chemistry,12,129918,PhD,97,4.8,Low
+758,Dr. Faculty658,History,2,58253,PhD,56,4.7,Low
+759,Dr. Faculty659,Psychology,30,143934,Masters,75,3.4,Low
+760,Dr. Faculty660,Physics,1,137700,PhD,63,3.9,Low
+761,Dr. Faculty661,English,2,126621,Masters,79,4.3,Medium
+762,Dr. Faculty662,Mathematics,15,94478,PhD,15,4.9,High
+763,Dr. Faculty663,Computer Science,15,139548,Masters,57,4.8,High
+764,Dr. Faculty664,Physics,31,142323,Masters,75,4.9,Medium
+765,Dr. Faculty665,Computer Science,38,51179,Masters,61,3.9,Medium
+766,Dr. Faculty666,Philosophy,35,110914,Masters,86,3.4,Medium
+767,Dr. Faculty667,English,29,146040,Masters,0,4.8,High
+768,Dr. Faculty668,History,36,63595,Masters,78,3.7,Medium
+769,Dr. Faculty669,English,14,122472,Masters,44,3.2,Low
+770,Dr. Faculty670,Computer Science,32,68531,Masters,45,4.5,Low
+771,Dr. Faculty671,Biology,18,67789,Masters,77,4.4,Very High
+772,Dr. Faculty672,Philosophy,2,61155,PhD,45,4.7,Very High
+773,Dr. Faculty673,History,16,144494,PhD,0,3.0,Very High
+774,Dr. Faculty674,Economics,38,129822,Masters,39,4.3,Low
+775,Dr. Faculty675,English,20,75914,Masters,56,3.3,High
+776,Dr. Faculty676,Chemistry,30,80708,PhD,87,5.0,Medium
+777,Dr. Faculty677,Chemistry,26,106065,PhD,80,4.2,Very High
+778,Dr. Faculty678,Economics,32,130538,Masters,74,4.0,Low
+779,Dr. Faculty679,Biology,22,89089,PhD,92,4.4,Medium
+780,Dr. Faculty680,History,10,108763,Masters,25,3.4,High
+781,Dr. Faculty681,Mathematics,32,129470,Masters,51,3.8,Low
+782,Dr. Faculty682,Mathematics,40,135896,Masters,70,3.8,Medium
+783,Dr. Faculty683,Psychology,24,108796,Masters,76,4.7,Very High
+784,Dr. Faculty684,Computer Science,24,53952,Masters,59,4.1,High
+785,Dr. Faculty685,Mathematics,35,79202,PhD,80,3.4,Low
+786,Dr. Faculty686,History,4,81556,Masters,75,3.7,Low
+787,Dr. Faculty687,History,38,119911,Masters,71,4.8,Low
+788,Dr. Faculty688,History,15,120205,PhD,6,4.8,High
+789,Dr. Faculty689,Philosophy,37,50134,PhD,9,3.1,Very High
+790,Dr. Faculty690,English,29,72818,Masters,50,3.6,Medium
+791,Dr. Faculty691,Economics,40,64939,PhD,56,4.4,Very High
+792,Dr. Faculty692,Chemistry,38,134646,PhD,83,3.4,Very High
+793,Dr. Faculty693,Computer Science,17,65111,PhD,12,3.5,Low
+794,Dr. Faculty694,History,24,86163,Masters,78,4.6,High
+795,Dr. Faculty695,Psychology,37,134083,Masters,25,3.3,Medium
+796,Dr. Faculty696,Economics,12,126518,Masters,68,3.2,Very High
+797,Dr. Faculty697,Computer Science,13,65608,Masters,50,3.1,Very High
+798,Dr. Faculty698,Computer Science,39,94764,PhD,10,3.2,Low
+799,Dr. Faculty699,Philosophy,14,133622,Masters,92,4.7,Medium
+800,Dr. Faculty700,Computer Science,14,108799,PhD,58,3.7,Low
+801,Dr. Faculty701,Psychology,28,121645,PhD,27,3.1,Low
+802,Dr. Faculty702,English,26,92962,Masters,87,3.0,Medium
+803,Dr. Faculty703,Mathematics,9,102662,PhD,38,4.1,Medium
+804,Dr. Faculty704,Biology,17,77338,Masters,16,3.6,Medium
+805,Dr. Faculty705,Philosophy,16,81132,Masters,78,3.2,Low
+806,Dr. Faculty706,Philosophy,33,99211,PhD,37,4.9,Very High
+807,Dr. Faculty707,English,4,54909,PhD,76,4.4,Medium
+808,Dr. Faculty708,Biology,38,131898,PhD,91,3.9,Medium
+809,Dr. Faculty709,Philosophy,1,71079,PhD,96,4.2,Low
+810,Dr. Faculty710,Biology,25,76509,PhD,57,3.2,Low
+811,Dr. Faculty711,Mathematics,20,79900,Masters,5,3.5,Low
+812,Dr. Faculty712,Physics,3,89527,PhD,69,3.0,Low
+813,Dr. Faculty713,Physics,16,84406,Masters,34,3.4,Very High
+814,Dr. Faculty714,History,37,64560,Masters,96,4.8,Very High
+815,Dr. Faculty715,English,20,59281,PhD,99,4.4,Low
+816,Dr. Faculty716,Computer Science,35,73442,Masters,11,4.0,High
+817,Dr. Faculty717,English,18,139565,Masters,79,4.7,Very High
+818,Dr. Faculty718,Chemistry,37,136905,PhD,4,4.2,Low
+819,Dr. Faculty719,Biology,16,74816,Masters,97,3.2,Very High
+820,Dr. Faculty720,Philosophy,34,52371,PhD,79,3.9,Medium
+821,Dr. Faculty721,Chemistry,38,113161,Masters,63,3.2,Medium
+822,Dr. Faculty722,Physics,17,114178,PhD,98,3.4,Very High
+823,Dr. Faculty723,Chemistry,19,65539,Masters,80,4.2,Medium
+824,Dr. Faculty724,Biology,14,103993,PhD,94,4.9,High
+825,Dr. Faculty725,English,35,57689,Masters,44,4.2,Medium
+826,Dr. Faculty726,Philosophy,10,111329,Masters,63,4.6,Low
+827,Dr. Faculty727,History,18,93266,Masters,90,4.6,Low
+828,Dr. Faculty728,Computer Science,12,86566,Masters,73,3.6,Very High
+829,Dr. Faculty729,Economics,20,70184,PhD,23,3.3,High
+830,Dr. Faculty730,Chemistry,17,113176,Masters,89,3.7,Medium
+831,Dr. Faculty731,Biology,11,136166,Masters,37,3.7,High
+832,Dr. Faculty732,English,21,139133,PhD,4,3.3,Medium
+833,Dr. Faculty733,Psychology,10,101121,Masters,63,4.3,Very High
+834,Dr. Faculty734,Psychology,39,52506,PhD,22,3.4,Very High
+835,Dr. Faculty735,Computer Science,4,84364,Masters,30,3.2,Medium
+836,Dr. Faculty736,English,29,102295,PhD,75,3.6,Medium
+837,Dr. Faculty737,Physics,12,101481,Masters,60,4.4,High
+838,Dr. Faculty738,English,19,61885,Masters,72,4.6,Medium
+839,Dr. Faculty739,Biology,29,114330,Masters,38,3.4,Very High
+840,Dr. Faculty740,Psychology,34,111920,PhD,76,3.6,Medium
+841,Dr. Faculty741,English,2,50105,PhD,3,4.2,Medium
+842,Dr. Faculty742,Mathematics,31,63983,PhD,90,3.4,Very High
+843,Dr. Faculty743,Mathematics,20,65257,PhD,69,4.3,High
+844,Dr. Faculty744,Biology,5,60722,Masters,57,3.7,Very High
+845,Dr. Faculty745,History,17,147561,Masters,50,3.8,Low
+846,Dr. Faculty746,Biology,31,112364,Masters,18,4.3,Medium
+847,Dr. Faculty747,Physics,31,143039,Masters,34,3.0,High
+848,Dr. Faculty748,Mathematics,14,60461,Masters,39,5.0,High
+849,Dr. Faculty749,Mathematics,24,110048,Masters,66,4.3,High
+850,Dr. Faculty750,English,36,142777,PhD,88,4.9,Medium
+851,Dr. Faculty751,History,4,66400,PhD,80,4.3,Low
+852,Dr. Faculty752,English,13,94052,PhD,79,3.4,Low
+853,Dr. Faculty753,Biology,39,143177,PhD,4,4.7,Medium
+854,Dr. Faculty754,Chemistry,26,112635,Masters,49,3.2,High
+855,Dr. Faculty755,History,25,60549,PhD,18,3.1,Low
+856,Dr. Faculty756,Chemistry,6,117936,PhD,26,3.8,High
+857,Dr. Faculty757,Chemistry,9,146753,Masters,80,4.0,Very High
+858,Dr. Faculty758,Computer Science,28,51699,Masters,0,4.3,Low
+859,Dr. Faculty759,History,14,108029,Masters,33,4.6,Medium
+860,Dr. Faculty760,Psychology,10,141673,PhD,60,3.8,Very High
+861,Dr. Faculty761,Mathematics,24,108547,Masters,70,4.9,High
+862,Dr. Faculty762,History,31,83062,PhD,36,4.8,Very High
+863,Dr. Faculty763,Biology,23,59500,PhD,11,4.9,Low
+864,Dr. Faculty764,Psychology,29,105226,Masters,91,4.4,Medium
+865,Dr. Faculty765,Psychology,12,70985,Masters,26,3.1,Medium
+866,Dr. Faculty766,Physics,32,92445,Masters,97,4.8,Medium
+867,Dr. Faculty767,Biology,11,102321,PhD,1,4.0,Medium
+868,Dr. Faculty768,Mathematics,18,115140,PhD,35,4.3,Medium
+869,Dr. Faculty769,Psychology,31,92292,Masters,85,4.8,Low
+870,Dr. Faculty770,History,33,136199,Masters,60,3.8,Medium
+871,Dr. Faculty771,Mathematics,20,90496,PhD,1,3.2,High
+872,Dr. Faculty772,Psychology,19,64378,PhD,34,4.0,Very High
+873,Dr. Faculty773,English,38,54633,PhD,27,4.1,Very High
+874,Dr. Faculty774,Philosophy,13,103305,PhD,6,4.3,High
+875,Dr. Faculty775,Psychology,22,123155,Masters,73,3.3,Very High
+876,Dr. Faculty776,Mathematics,13,84628,Masters,79,3.9,High
+877,Dr. Faculty777,Psychology,25,109396,Masters,34,3.8,Low
+878,Dr. Faculty778,English,40,76891,PhD,36,5.0,High
+879,Dr. Faculty779,History,34,57828,PhD,95,3.2,Medium
+880,Dr. Faculty780,Chemistry,4,79979,Masters,42,4.2,Low
+881,Dr. Faculty781,Biology,21,132136,Masters,63,3.5,Medium
+882,Dr. Faculty782,Computer Science,21,100007,PhD,90,3.1,Very High
+883,Dr. Faculty783,English,23,135359,PhD,54,4.0,Very High
+884,Dr. Faculty784,Economics,34,57626,Masters,61,4.0,Very High
+885,Dr. Faculty785,Biology,18,70181,PhD,36,4.8,High
+886,Dr. Faculty786,History,13,73734,Masters,56,3.1,Very High
+887,Dr. Faculty787,Chemistry,29,96968,Masters,58,4.0,Very High
+888,Dr. Faculty788,Biology,8,65934,Masters,15,4.2,Medium
+889,Dr. Faculty789,Chemistry,7,68863,Masters,8,3.2,Medium
+890,Dr. Faculty790,Computer Science,1,54615,Masters,50,3.6,High
+891,Dr. Faculty791,Philosophy,24,59282,PhD,0,3.0,Medium
+892,Dr. Faculty792,Mathematics,35,126243,PhD,9,3.1,High
+893,Dr. Faculty793,History,32,71523,Masters,96,4.5,Medium
+894,Dr. Faculty794,Chemistry,28,53151,PhD,5,3.4,Low
+895,Dr. Faculty795,Philosophy,32,147586,PhD,67,4.1,Medium
+896,Dr. Faculty796,Psychology,36,84932,Masters,21,3.9,High
+897,Dr. Faculty797,Physics,37,81891,PhD,100,4.7,High
+898,Dr. Faculty798,English,1,103509,PhD,45,4.8,Medium
+899,Dr. Faculty799,History,30,124996,Masters,21,4.1,Very High
+900,Dr. Faculty800,Mathematics,23,81227,Masters,48,4.6,Low
+901,Dr. Faculty801,Physics,1,129156,Masters,10,3.4,Low
+902,Dr. Faculty802,Economics,32,54106,PhD,17,3.1,Low
+903,Dr. Faculty803,Economics,37,94398,Masters,27,4.9,Very High
+904,Dr. Faculty804,Mathematics,17,69738,Masters,7,4.2,Low
+905,Dr. Faculty805,Biology,25,116959,PhD,94,4.1,High
+906,Dr. Faculty806,History,27,135405,Masters,74,3.6,High
+907,Dr. Faculty807,Economics,13,129615,Masters,49,4.1,Medium
+908,Dr. Faculty808,Chemistry,16,53042,PhD,90,3.6,Very High
+909,Dr. Faculty809,Philosophy,19,90253,Masters,74,4.4,Very High
+910,Dr. Faculty810,Philosophy,28,142696,Masters,17,3.4,Medium
+911,Dr. Faculty811,Philosophy,29,55315,Masters,3,4.6,Low
+912,Dr. Faculty812,Philosophy,8,145963,PhD,22,5.0,High
+913,Dr. Faculty813,English,34,107688,PhD,77,4.0,Low
+914,Dr. Faculty814,Physics,12,100983,Masters,39,3.9,Low
+915,Dr. Faculty815,Physics,24,139221,PhD,14,3.9,High
+916,Dr. Faculty816,Biology,10,55243,PhD,59,3.7,High
+917,Dr. Faculty817,Mathematics,10,102786,PhD,8,4.3,High
+918,Dr. Faculty818,Chemistry,15,108686,PhD,0,4.7,Medium
+919,Dr. Faculty819,Philosophy,21,113413,PhD,34,4.7,Low
+920,Dr. Faculty820,Chemistry,23,67079,Masters,25,4.0,Medium
+921,Dr. Faculty821,Computer Science,26,148186,Masters,89,4.2,Very High
+922,Dr. Faculty822,Philosophy,29,108415,Masters,71,4.3,High
+923,Dr. Faculty823,Biology,3,89799,PhD,69,3.8,Low
+924,Dr. Faculty824,Chemistry,27,58081,PhD,10,4.6,Low
+925,Dr. Faculty825,Psychology,28,84366,PhD,35,3.6,High
+926,Dr. Faculty826,Mathematics,38,70053,Masters,10,3.0,Low
+927,Dr. Faculty827,Chemistry,6,99086,PhD,49,3.0,High
+928,Dr. Faculty828,Mathematics,29,67263,Masters,64,3.3,Medium
+929,Dr. Faculty829,Computer Science,18,59171,PhD,32,4.5,High
+930,Dr. Faculty830,Chemistry,6,128270,Masters,42,4.0,Low
+931,Dr. Faculty831,Mathematics,6,143738,PhD,45,4.7,Very High
+932,Dr. Faculty832,History,21,99199,PhD,70,4.1,High
+933,Dr. Faculty833,Chemistry,21,106669,Masters,44,4.1,Very High
+934,Dr. Faculty834,Psychology,34,147261,Masters,56,3.4,Very High
+935,Dr. Faculty835,Chemistry,3,124898,Masters,62,4.8,High
+936,Dr. Faculty836,Psychology,14,101846,PhD,24,3.6,High
+937,Dr. Faculty837,Philosophy,25,134483,Masters,53,4.7,Very High
+938,Dr. Faculty838,Biology,2,80085,PhD,54,4.0,Low
+939,Dr. Faculty839,Philosophy,39,96527,PhD,53,3.3,Very High
+940,Dr. Faculty840,English,22,73517,Masters,1,3.6,High
+941,Dr. Faculty841,Physics,27,107923,PhD,24,4.6,Very High
+942,Dr. Faculty842,English,33,135278,PhD,37,4.8,Low
+943,Dr. Faculty843,Physics,11,72543,Masters,75,3.2,Low
+944,Dr. Faculty844,Psychology,10,107000,PhD,11,4.8,Low
+945,Dr. Faculty845,Philosophy,37,109106,Masters,53,4.6,Very High
+946,Dr. Faculty846,Philosophy,30,92603,Masters,93,4.0,Low
+947,Dr. Faculty847,Philosophy,40,70574,Masters,38,4.4,Medium
+948,Dr. Faculty848,Philosophy,18,138030,PhD,55,4.3,Low
+949,Dr. Faculty849,English,40,95028,PhD,83,4.1,Very High
+950,Dr. Faculty850,Physics,29,136863,PhD,68,4.2,Very High
+951,Dr. Faculty851,Psychology,9,111460,Masters,1,3.3,High
+952,Dr. Faculty852,Psychology,20,66991,Masters,100,4.7,Low
+953,Dr. Faculty853,Economics,32,79854,PhD,88,4.9,Medium
+954,Dr. Faculty854,Physics,34,146148,PhD,32,3.8,Low
+955,Dr. Faculty855,Biology,19,65323,Masters,22,3.9,High
+956,Dr. Faculty856,Chemistry,22,110616,PhD,11,4.4,Low
+957,Dr. Faculty857,Physics,6,65020,PhD,50,3.5,Medium
+958,Dr. Faculty858,English,21,101175,PhD,9,4.8,Low
+959,Dr. Faculty859,Physics,36,60928,PhD,17,4.9,Medium
+960,Dr. Faculty860,History,27,53572,Masters,64,3.7,Low
+961,Dr. Faculty861,Computer Science,25,51024,PhD,62,5.0,High
+962,Dr. Faculty862,English,21,88268,PhD,19,3.6,Medium
+963,Dr. Faculty863,Economics,34,142885,Masters,82,4.7,High
+964,Dr. Faculty864,Chemistry,10,98044,PhD,41,4.2,Very High
+965,Dr. Faculty865,Mathematics,17,141946,PhD,74,3.1,Very High
+966,Dr. Faculty866,Physics,4,132083,Masters,73,3.9,High
+967,Dr. Faculty867,History,38,83514,PhD,93,3.4,Low
+968,Dr. Faculty868,Computer Science,8,109377,PhD,61,3.4,High
+969,Dr. Faculty869,Chemistry,32,132871,Masters,73,4.2,High
+970,Dr. Faculty870,English,40,70359,PhD,17,4.3,Medium
+971,Dr. Faculty871,Philosophy,4,117794,PhD,56,4.1,Very High
+972,Dr. Faculty872,Psychology,31,75784,Masters,26,3.2,High
+973,Dr. Faculty873,Computer Science,10,72854,PhD,33,3.5,Low
+974,Dr. Faculty874,Biology,4,135513,PhD,35,3.6,Very High
+975,Dr. Faculty875,Biology,1,52391,Masters,9,4.9,Medium
+976,Dr. Faculty876,Biology,14,124094,PhD,8,4.5,Very High
+977,Dr. Faculty877,Philosophy,30,96638,PhD,92,4.0,Very High
+978,Dr. Faculty878,History,39,87563,Masters,86,4.7,Medium
+979,Dr. Faculty879,Psychology,9,62858,Masters,75,3.8,Medium
+980,Dr. Faculty880,Physics,12,89442,PhD,86,4.3,Very High
+981,Dr. Faculty881,Economics,25,124090,PhD,57,3.6,Low
+982,Dr. Faculty882,Computer Science,23,101364,Masters,16,4.5,Very High
+983,Dr. Faculty883,English,13,115360,Masters,38,3.9,Low
+984,Dr. Faculty884,Economics,5,141104,PhD,9,3.9,Medium
+985,Dr. Faculty885,Chemistry,28,126570,PhD,37,3.8,Very High
+986,Dr. Faculty886,Mathematics,1,73822,PhD,53,4.3,Low
+987,Dr. Faculty887,History,28,73299,PhD,97,4.1,High
+988,Dr. Faculty888,Physics,18,105081,PhD,64,4.4,High
+989,Dr. Faculty889,Chemistry,18,147688,PhD,16,3.9,Medium
+990,Dr. Faculty890,Computer Science,22,95579,Masters,36,4.1,Very High
+991,Dr. Faculty891,Mathematics,33,85882,PhD,37,4.9,Medium
+992,Dr. Faculty892,Philosophy,2,138523,PhD,72,4.9,Medium
+993,Dr. Faculty893,Computer Science,1,130988,PhD,45,3.8,Low
+994,Dr. Faculty894,Mathematics,23,87006,PhD,96,4.3,Low
+995,Dr. Faculty895,Chemistry,15,124358,PhD,55,4.0,Low
+996,Dr. Faculty896,Mathematics,20,83915,PhD,42,3.7,Medium
+997,Dr. Faculty897,History,11,123085,Masters,30,4.5,Medium
+998,Dr. Faculty898,History,17,50934,PhD,70,3.0,Medium
+999,Dr. Faculty899,Psychology,16,111034,PhD,72,3.2,High
+1000,Dr. Faculty900,Economics,34,140924,PhD,57,4.9,Very High
+1001,Dr. Faculty901,Biology,16,144571,Masters,22,4.1,Medium
+1002,Dr. Faculty902,Psychology,12,61332,Masters,14,4.4,Medium
+1003,Dr. Faculty903,English,39,86233,Masters,92,4.2,Medium
+1004,Dr. Faculty904,Philosophy,19,81920,Masters,62,4.2,Low
+1005,Dr. Faculty905,Computer Science,15,55496,Masters,100,3.7,Low
+1006,Dr. Faculty906,English,6,51287,PhD,81,4.3,High
+1007,Dr. Faculty907,Biology,18,110678,PhD,46,3.3,High
+1008,Dr. Faculty908,Biology,35,60633,Masters,60,4.6,High
+1009,Dr. Faculty909,Biology,5,58756,PhD,53,4.2,Low
+1010,Dr. Faculty910,English,2,120210,Masters,99,4.7,High
+1011,Dr. Faculty911,Physics,10,129216,PhD,30,5.0,Medium
+1012,Dr. Faculty912,Physics,5,95322,PhD,29,3.8,High
+1013,Dr. Faculty913,History,5,91017,PhD,21,3.4,Very High
+1014,Dr. Faculty914,Psychology,5,137443,PhD,82,3.8,High
+1015,Dr. Faculty915,Philosophy,8,57910,PhD,83,3.4,Very High
+1016,Dr. Faculty916,Philosophy,24,82679,Masters,66,3.5,Low
+1017,Dr. Faculty917,Biology,9,108479,PhD,93,4.7,Low
+1018,Dr. Faculty918,Biology,34,106102,Masters,90,4.1,Low
+1019,Dr. Faculty919,English,7,84639,PhD,76,3.4,Low
+1020,Dr. Faculty920,Computer Science,18,112881,PhD,65,3.8,High
+1021,Dr. Faculty921,Psychology,10,148557,PhD,31,4.3,Very High
+1022,Dr. Faculty922,Economics,22,139949,Masters,15,4.1,High
+1023,Dr. Faculty923,History,6,85750,Masters,78,3.3,Medium
+1024,Dr. Faculty924,Mathematics,7,148640,Masters,99,4.4,High
+1025,Dr. Faculty925,Economics,14,95193,Masters,15,4.0,High
+1026,Dr. Faculty926,History,32,140030,PhD,80,3.2,High
+1027,Dr. Faculty927,Computer Science,39,70751,Masters,53,4.5,Medium
+1028,Dr. Faculty928,Mathematics,16,147199,Masters,9,3.3,Low
+1029,Dr. Faculty929,English,7,110654,PhD,60,4.7,Medium
+1030,Dr. Faculty930,English,18,126933,PhD,9,5.0,Low
+1031,Dr. Faculty931,History,34,80414,Masters,34,3.5,High
+1032,Dr. Faculty932,Psychology,34,63883,PhD,61,4.8,Medium
+1033,Dr. Faculty933,Computer Science,27,125125,Masters,56,3.7,High
+1034,Dr. Faculty934,Mathematics,5,68369,Masters,26,4.5,Medium
+1035,Dr. Faculty935,Physics,16,135558,Masters,34,3.9,High
+1036,Dr. Faculty936,Philosophy,7,113471,Masters,89,3.9,Medium
+1037,Dr. Faculty937,Physics,38,108235,Masters,77,4.9,Very High
+1038,Dr. Faculty938,Computer Science,10,123420,PhD,97,3.5,Medium
+1039,Dr. Faculty939,Chemistry,14,139158,Masters,59,3.3,Medium
+1040,Dr. Faculty940,English,25,120900,PhD,32,3.6,Medium
+1041,Dr. Faculty941,Psychology,12,90013,Masters,50,3.1,Very High
+1042,Dr. Faculty942,Philosophy,39,149791,Masters,58,3.4,Medium
+1043,Dr. Faculty943,Biology,33,55332,Masters,32,3.1,High
+1044,Dr. Faculty944,Biology,39,142913,PhD,36,4.0,Very High
+1045,Dr. Faculty945,Biology,22,132579,Masters,49,3.1,Medium
+1046,Dr. Faculty946,Chemistry,11,54281,Masters,1,3.9,Very High
+1047,Dr. Faculty947,English,24,108975,Masters,72,3.2,Very High
+1048,Dr. Faculty948,English,14,75777,PhD,7,3.7,Low
+1049,Dr. Faculty949,English,38,109261,PhD,73,5.0,High
+1050,Dr. Faculty950,Economics,17,137704,PhD,62,3.5,High
+1051,Dr. Faculty951,Mathematics,11,101055,PhD,13,3.0,High
+1052,Dr. Faculty952,Computer Science,29,92012,Masters,22,3.8,High
+1053,Dr. Faculty953,Physics,23,113282,PhD,5,4.3,High
+1054,Dr. Faculty954,Psychology,15,108863,PhD,10,3.5,High
+1055,Dr. Faculty955,English,17,109814,PhD,57,5.0,Low
+1056,Dr. Faculty956,History,13,86789,Masters,15,4.7,High
+1057,Dr. Faculty957,Psychology,19,53877,PhD,26,4.4,Very High
+1058,Dr. Faculty958,Physics,29,125948,PhD,45,4.3,High
+1059,Dr. Faculty959,Biology,36,103442,Masters,24,3.2,Low
+1060,Dr. Faculty960,Mathematics,16,122540,PhD,92,4.8,High
+1061,Dr. Faculty961,Computer Science,32,63525,PhD,70,4.5,Medium
+1062,Dr. Faculty962,History,28,117859,Masters,16,3.1,Very High
+1063,Dr. Faculty963,English,27,82648,PhD,98,4.3,Low
+1064,Dr. Faculty964,Physics,25,61106,Masters,5,3.2,Very High
+1065,Dr. Faculty965,History,4,127300,Masters,64,3.0,High
+1066,Dr. Faculty966,English,21,123489,PhD,8,3.9,High
+1067,Dr. Faculty967,Mathematics,30,132491,Masters,1,3.9,Very High
+1068,Dr. Faculty968,Computer Science,32,68527,PhD,50,4.1,Low
+1069,Dr. Faculty969,Psychology,38,132739,Masters,22,4.1,Very High
+1070,Dr. Faculty970,Economics,15,50447,Masters,70,3.8,Very High
+1071,Dr. Faculty971,History,30,79094,PhD,46,4.8,Medium
+1072,Dr. Faculty972,Economics,7,71011,PhD,97,3.3,Low
+1073,Dr. Faculty973,Chemistry,6,124766,PhD,67,4.4,Medium
+1074,Dr. Faculty974,Mathematics,7,113256,Masters,12,3.4,Very High
+1075,Dr. Faculty975,Physics,24,64951,PhD,17,4.3,Low
+1076,Dr. Faculty976,Mathematics,27,71232,PhD,97,3.0,Medium
+1077,Dr. Faculty977,English,6,52854,Masters,66,4.5,Low
+1078,Dr. Faculty978,Economics,29,147787,PhD,20,4.7,Very High
+1079,Dr. Faculty979,Physics,40,55980,Masters,19,4.1,Medium
+1080,Dr. Faculty980,Physics,22,135016,Masters,32,3.4,Medium
+1081,Dr. Faculty981,Mathematics,14,111466,Masters,43,4.6,High
+1082,Dr. Faculty982,Philosophy,37,60047,Masters,4,3.3,High
+1083,Dr. Faculty983,Mathematics,36,71928,PhD,12,4.3,Medium
+1084,Dr. Faculty984,Psychology,12,138733,PhD,46,4.7,High
+1085,Dr. Faculty985,Psychology,12,94885,PhD,93,3.1,Very High
+1086,Dr. Faculty986,Psychology,31,92337,Masters,12,4.6,Medium
+1087,Dr. Faculty987,Philosophy,20,71102,Masters,76,3.6,High
+1088,Dr. Faculty988,Physics,23,64405,PhD,82,3.0,High
+1089,Dr. Faculty989,Computer Science,24,93006,PhD,72,4.2,Medium
+1090,Dr. Faculty990,History,1,90441,PhD,46,3.3,Low
+1091,Dr. Faculty991,Biology,32,51595,PhD,50,3.3,High
+1092,Dr. Faculty992,Computer Science,17,88185,PhD,46,3.6,Medium
+1093,Dr. Faculty993,Physics,18,112761,PhD,34,4.2,Low
+1094,Dr. Faculty994,Economics,16,114203,Masters,98,4.3,Medium
+1095,Dr. Faculty995,History,27,54310,Masters,65,4.7,Low
+1096,Dr. Faculty996,Economics,36,80600,Masters,7,4.1,Very High
+1097,Dr. Faculty997,Economics,8,136745,PhD,31,4.6,Medium
+1098,Dr. Faculty998,Computer Science,40,103199,PhD,8,4.0,Very High
+1099,Dr. Faculty999,History,7,128814,PhD,74,3.4,High
+1100,Dr. Faculty1000,Chemistry,39,110197,Masters,39,3.7,Very High
